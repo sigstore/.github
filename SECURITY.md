@@ -22,7 +22,6 @@ The SRC currently consists of:
 
 * Luke Hinds (lhinds@sigstore.dev)
 * Bob Callaway (bcallaway@sigstore.dev)
-* Hayden Blauzvern (hblauzvern@sigstore.dev)
 * Fredrik Skogman (kommendorkapten@sigstore.dev)
 * Santiago Torres-Arias (santiagotorres@sigstore.dev)
 * Zach Steindler (steiza@sigstore.dev)
