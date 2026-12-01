@@ -67,6 +67,7 @@ Thank you to the previous members of the SRC!
 
 * Dan Lorenc
 * Asra Ali
+* Hayden Blauzvern
 
 ## Disclosures
 
