@@ -4,11 +4,35 @@ Sigstore is a growing community of volunteers, users, and vendors. The Sigstore 
 
 ## Reporting a vulnerability
 
-Send the vulnerability disclosure to security@sigstore.dev. The Security Response Committee will acknowledge the report within 24 hours.
+**Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
 
-Include steps to reproduce the vulnerability, the vulnerable versions, and any additional files to reproduce the vulnerability.
+The Security Response Committee (SRC) aims to acknowledge vulnerability reports within 48 hours.
 
-If you are only comfortable sharing under GPG, please start by sending an email requesting a public PGP key to use for encryption.
+### Primary Method: GitHub Private Vulnerability Reporting
+
+Please report vulnerabilities using [GitHub Private Vulnerability Reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability) on the affected repository:
+
+1. Navigate to the affected repository under `https://github.com/sigstore/<repository>` (for example, `cosign`, `rekor`, or `fulcio`).
+2. Select the **Security** tab, open **Advisories**, and click **Report a vulnerability** (or go directly to `https://github.com/sigstore/<repository>/security/advisories/new`).
+3. Complete the advisory form with the details below and submit it.
+
+### Backup Method: Email
+
+Only use `security@sigstore.dev` as a backup when GitHub Private Vulnerability Reporting is not an option—for example, if:
+
+- You do not have a GitHub account.
+- Private Vulnerability Reporting is not enabled on the affected repository.
+- The issue affects shared infrastructure (such as the public-good instance) or spans multiple repositories and it is unclear where to file.
+- You require PGP-encrypted email. In this case, send an initial email requesting a public PGP key before sharing sensitive details.
+
+### What to Include
+
+To help us triage and resolve the issue quickly, please include:
+
+- **Affected component and versions**: Repository, package, or service affected and the vulnerable version(s).
+- **Description and impact**: What the vulnerability is and what an attacker can achieve.
+- **Reproduction steps**: Clear, step-by-step instructions along with any proof-of-concept code, payloads, logs, or supporting files.
+- **Mitigations or suggested fixes** (optional): Any workarounds or patches you are aware of.
 
 ## Security Response Committee (SRC)
 
@@ -35,7 +59,7 @@ The SRC members will share various tasks as listed below:
 
 ### Contacting the Security Response Committee
 
-Contact the team by sending email to security@sigstore.dev.
+For general security inquiries, contact the team by sending email to security@sigstore.dev. To report a vulnerability, please follow the [Reporting a vulnerability](#reporting-a-vulnerability) instructions above.
 
 ### Security Response Committee Membership
 
