@@ -6,7 +6,7 @@ Sigstore is a growing community of volunteers, users, and vendors. The Sigstore 
 
 **Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
 
-The Security Response Committee (SRC) aims to acknowledge vulnerability reports within 24 hours.
+The Security Response Committee (SRC) aims to acknowledge vulnerability reports within 48 hours.
 
 ### Primary Method: GitHub Private Vulnerability Reporting
 
